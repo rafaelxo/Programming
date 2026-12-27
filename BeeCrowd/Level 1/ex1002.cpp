@@ -1,9 +1,10 @@
 #include <iostream>
+#include <iomanip>
 using namespace std;
 
-int main () {
+int main() {
     double r;
     cin >> r;
-    cout << "A=" << 3.14159 * r * r << endl;
+    cout << "A=" << fixed << setprecision(4) << 3.14159 * r * r << endl;
     return 0;
 }
