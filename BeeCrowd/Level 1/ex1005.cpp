@@ -3,8 +3,8 @@
 using namespace std;
 
 int main() {
-    double A, B, C;
-    cin >> A >> B >> C;
-    cout << "MEDIA = " << fixed << setprecision(1) << (A * 2 + B * 3 + C * 5) / 10 << endl;
+    double A, B;
+    cin >> A >> B;
+    cout << "MEDIA = " << fixed << setprecision(5) << (A * 3.5 + B * 7.5) / 11 << endl;
     return 0;
 }
